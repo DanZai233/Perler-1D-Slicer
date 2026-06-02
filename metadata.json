@@ -1,0 +1,6 @@
+{
+  "name": "Perler 1D Slicer",
+  "description": "2D to 1D sequence generator for single-tube perler bead printers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
